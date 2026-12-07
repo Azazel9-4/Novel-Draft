@@ -677,8 +677,5 @@ He hurriedly gathers his things and heads toward the bathroom.
 
 The peaceful morning is suddenly replaced by the sound of rushing footsteps.
 
-And just like that, his ordinary day begins.
-
-[choices: Sample choice | Take the jeepney => Branch A would load here. Chapter 2A isn't written yet. | Walk there => Branch B would load here. Chapter 2B isn't written yet.]
 
 [end: Not yet finished... End of Chapter 1]
